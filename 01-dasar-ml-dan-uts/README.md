@@ -1,10 +1,10 @@
-# Fondasi & Machine Learning Klasik 📚
+# Fondasi & Machine Learning Klasik 
 
 Folder ini berisi tugas-tugas mingguan (Minggu 1 s.d. 7) serta proyek Ujian Tengah Semester (UTS) yang mencakup dasar-dasar pemodelan *Machine Learning* klasik, eksplorasi data, rekayasa fitur, dan evaluasi model.
 
 ---
 
-## 📂 Daftar Isi & Detail Materi
+##  Daftar Isi & Detail Materi
 
 Setiap folder di bawah ini dilengkapi dengan notebook analisis (`.ipynb`) dan dataset terkait:
 
@@ -37,7 +37,7 @@ Setiap folder di bawah ini dilengkapi dengan notebook analisis (`.ipynb`) dan da
 
 ---
 
-## 🚀 Pustaka yang Digunakan
+##  Pustaka yang Digunakan
 Notebook dalam folder ini menggunakan pustaka-pustaka analisis standar:
 *   `pandas` & `numpy` (pemuatan dan pemrosesan data)
 *   `matplotlib` & `seaborn` (visualisasi hasil EDA dan evaluasi)

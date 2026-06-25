@@ -1,4 +1,4 @@
-# Study Machine Learning 🤖
+# Study Machine Learning 
 
 Repository ini merupakan hasil gabungan dari tugas-tugas kuliah dan praktik mandiri untuk mempelajari Machine Learning (Pembelajaran Mesin). Penggabungan ini bertujuan untuk memetakan alur belajar (*flow of study*) secara terstruktur, mulai dari konsep paling dasar hingga topik tingkat lanjut seperti *Deep Learning*.
 
@@ -6,11 +6,11 @@ Repositori ini terdokumentasi menggunakan **Bahasa Indonesia** sebagai bahasa pe
 
 ---
 
-## 🗺️ Alur Belajar & Struktur Folder
+##  Alur Belajar & Struktur Folder
 
 Repositori ini dibagi menjadi dua bagian utama yang mencerminkan tahapan pembelajaran:
 
-### 📁 [01-dasar-ml-dan-uts/](file:///c:/Users/M.Fitran/Documents/study-machine-learning/01-dasar-ml-dan-uts) (Fondasi & Machine Learning Klasik)
+###  [01-dasar-ml-dan-uts/](file:///c:/Users/M.Fitran/Documents/study-machine-learning/01-dasar-ml-dan-uts) (Fondasi & Machine Learning Klasik)
 Bagian ini berfokus pada fondasi matematika, konsep dasar *Machine Learning* klasik, pemrosesan data (*data preprocessing*), eksplorasi data (*EDA*), serta pemodelan prediktif awal. Materi disajikan secara mingguan (Minggu 1 s.d. 7) yang ditutup dengan proyek Ujian Tengah Semester (UTS):
 *   **Week 1 (Regresi & Klasifikasi Dasar)**: Regresi harga/fitur kendaraan (data otomotif) dan klasifikasi biner/multikelas penyakit jantung.
 *   **Week 2 (Eksplorasi Regresi & Klasifikasi)**: Regresi harga rumah di Boston dan klasifikasi kualitas air Sungai Citarum.
@@ -23,7 +23,7 @@ Bagian ini berfokus pada fondasi matematika, konsep dasar *Machine Learning* kla
 
 ---
 
-### 📁 [02-praktik-buku-dan-uas/](file:///c:/Users/M.Fitran/Documents/study-machine-learning/02-praktik-buku-dan-uas) (Praktik Lanjut, Deep Learning & UAS)
+###  [02-praktik-buku-dan-uas/](file:///c:/Users/M.Fitran/Documents/study-machine-learning/02-praktik-buku-dan-uas) (Praktik Lanjut, Deep Learning & UAS)
 Bagian ini berfokus pada pemahaman komprehensif berbasis proyek menggunakan buku referensi populer ***Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Edition)*** oleh Aurélien Géron. Terdiri atas latihan bab demi bab (Bab 1 s.d. 19) dan proyek Ujian Akhir Semester (UAS):
 *   **Bab 1 - 9 (Dasar-dasar ML & Algoritma Lanjut)**: Penjelasan lanskap ML, proyek *end-to-end*, klasifikasi digit MNIST, mekanisme pelatihan model linier, Support Vector Machines (SVM), Decision Trees, Ensemble Learning, reduksi dimensi, dan teknik Unsupervised Learning.
 *   **Bab 10 - 19 (Neural Networks & Deep Learning)**: Implementasi jaringan saraf tiruan menggunakan TensorFlow dan Keras. Mencakup pembuatan model kustom, deep computer vision (CNN), pemrosesan sekuensial (RNN), pemrosesan bahasa alami (NLP & Attention), Autoencoders, Generative Adversarial Networks (GAN), Reinforcement Learning, serta deployment model pada skala produksi.
@@ -32,7 +32,7 @@ Bagian ini berfokus pada pemahaman komprehensif berbasis proyek menggunakan buku
 
 ---
 
-## 🛠️ Alat, Pustaka & Prasyarat
+##  Alat, Pustaka & Prasyarat
 
 Untuk menjalankan kode-kode di dalam repositori ini (berkas `.ipynb`), Anda disarankan menyiapkan lingkungan kerja Python dengan pustaka-pustaka berikut:
 - **Programming Language**: Python (versi 3.8 ke atas)
