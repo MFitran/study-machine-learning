@@ -1,4 +1,4 @@
-# Machine-Learning-1
+# Praktik Buku Lanjut & UAS 📖
 ## Pendahuluan
 
 Dokumen ini merangkum pemahaman mendalam dan keterampilan praktis dalam mengimplementasikan konsep inti Machine Learning. Rangkuman ini didasarkan pada buku *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems* (O’Reilly) edisi ke-2, yang diperbarui untuk TensorFlow 2.
